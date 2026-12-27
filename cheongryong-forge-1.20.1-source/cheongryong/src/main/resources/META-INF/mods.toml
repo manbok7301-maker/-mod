@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="cheongryong"
+version="1.0.0"
+displayName="Cheongryong Boss"
+description='''Azure Dragon (Cheongryong) boss mod for Minecraft 1.20.1 Forge.
+Summon the powerful blue dragon boss with lightning and storm attacks.
+Requires GeckoLib.'''
+authors="Cheongryong"
+displayURL=""
+logoFile=""
+
+[[dependencies.cheongryong]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.cheongryong]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.cheongryong]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="AFTER"
+side="BOTH"
